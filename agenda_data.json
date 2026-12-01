@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-11-29T19:32:24.895881Z",
+    "last_updated": "2026-12-01T00:31:36.393470Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-08-31",
+    "cutoff_date": "2026-09-01",
     "total_agenda_items": 74,
     "total_sfr_items": 45,
     "total_attachments": 0
@@ -700,18 +700,18 @@
       "county": "Dallas",
       "city": "Mesquite",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-12-02",
-      "agenda_url": "https://www.cityofmesquite.com/AgendaCenter/ViewFile/Agenda/_12022026-2324",
+      "meeting_date": "2026-12-03",
+      "agenda_url": "https://www.cityofmesquite.com/AgendaCenter/ViewFile/Agenda/_12032026-2328",
       "items": [],
       "sfr_items": [],
-      "status": "PDF parsed (11 lines) but no rezone/plat/comp plan items"
+      "status": "PDF parsed (34 lines) but no rezone/plat/comp plan items"
     },
     {
       "county": "Dallas",
       "city": "Mesquite",
       "board": "City Council",
-      "meeting_date": "2026-12-02",
-      "agenda_url": "https://www.cityofmesquite.com/AgendaCenter/ViewFile/Agenda/_12022026-2324",
+      "meeting_date": "2026-12-03",
+      "agenda_url": "https://www.cityofmesquite.com/AgendaCenter/ViewFile/Agenda/_12032026-2328",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
