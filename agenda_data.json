@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-12-01T00:31:36.393470Z",
+    "last_updated": "2026-12-02T09:00:05.144861Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-01",
-    "total_agenda_items": 74,
-    "total_sfr_items": 45,
+    "cutoff_date": "2026-09-03",
+    "total_agenda_items": 52,
+    "total_sfr_items": 34,
     "total_attachments": 0
   },
   "summaries": [
@@ -92,149 +92,21 @@
       "county": "Tarrant",
       "city": "Southlake",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-12-03",
-      "agenda_url": "https://www.cityofsouthlake.com/AgendaCenter/ViewFile/Agenda/_12032026-2365",
-      "items": [
-        {
-          "text": "Consider: ZA26-0080, Zoning Change and Site Plan for Shivers’ Farm for Whole Foods",
-          "attachments": []
-        }
-      ],
+      "meeting_date": "2026-12-08",
+      "agenda_url": "https://www.cityofsouthlake.com/AgendaCenter/ViewFile/Agenda/_12082026-2375",
+      "items": [],
       "sfr_items": [],
-      "status": "success"
+      "status": "PDF parsed (21 lines) but no rezone/plat/comp plan items"
     },
     {
       "county": "Tarrant",
       "city": "Southlake",
       "board": "City Council",
-      "meeting_date": "2026-12-01",
-      "agenda_url": "https://www.cityofsouthlake.com/AgendaCenter/ViewFile/Agenda/_12012026-2371",
-      "items": [
-        {
-          "text": "F. TABLE: Ordinance No. 480-850, ZA26-0046, 2nd Reading, Zoning Change and Site Plan for Magnolia Office Park, on property described as Tract 5B06,",
-          "attachments": []
-        },
-        {
-          "text": "B. Ordinance No. 480-852, ZA26-0063, 2nd Reading, Zoning Change and",
-          "attachments": []
-        },
-        {
-          "text": "C. Ordinance No. 480-853, ZA26-0075, 2nd Reading, Zoning Change for 4060",
-          "attachments": []
-        },
-        {
-          "text": "4E. ORDINANCE NO. 480-853, ZA26-0075, 1ST READING, ZONING CHANGE FOR",
-          "attachments": []
-        },
-        {
-          "text": "THE CITY OF SOUTHLAKE CONSOLIDATED FUTURE LAND USE PLAN, AN",
-          "attachments": []
-        },
-        {
-          "text": "ELEMENT OF THE SOUTHLAKE COMPREHENSIVE PLAN, FOR TOUCHMARK,",
-          "attachments": []
-        },
-        {
-          "text": "4J. TABLE: ORDINANCE NO. 480-851, ZA26-0052, 1ST READING, ZONING CHANGE",
-          "attachments": []
-        },
-        {
-          "text": "6A. ORDINANCE NO. 480-667C, ZA26-0010, 2ND READING, ZONING CHANGE AND",
-          "attachments": []
-        },
-        {
-          "text": "Ordinance No. 480-667c, ZA26-0010, 2nd Reading, Zoning Change and Site Plan for Chapel",
-          "attachments": []
-        },
-        {
-          "text": "7A. ORDINANCE NO. 480-852, ZA26-0063, 1ST READING, ZONING CHANGE AND",
-          "attachments": []
-        },
-        {
-          "text": "Zoning Change and Concept Plan for Liberty Place on property described as Lot 1, T.J.",
-          "attachments": []
-        },
-        {
-          "text": "Approving the zoning change and concept plan to develop six single-family lots on approx. 3.52 acres in accordance with “SF-20A” zoning regulations.",
-          "attachments": []
-        },
-        {
-          "text": "Concept Plan (ZA25-0014) and Preliminary Plat (ZA25-0049) for seven residential lots, ranging in size from approximately 43,600 to 52,900 square feet. No changes to the plat are proposed as part of this extension request.",
-          "attachments": []
-        },
-        {
-          "text": "May 6, 2025, A zoning change and concept plan was approved for 7 residential lots (ZA25-0014)",
-          "attachments": []
-        },
-        {
-          "text": "August 19, 2025, A preliminary plat was approved for 7 residential lots",
-          "attachments": []
-        },
-        {
-          "text": "COMPREHENSIVE PLAN: Consolidated Future Land Use Plan",
-          "attachments": []
-        },
-        {
-          "text": "The future land use designation for the site is “Low Density Residential”.",
-          "attachments": []
-        },
-        {
-          "text": "E. Bob Jones Rd. and all internal street frontages, the concept plan with the zoning case was approved with no sidewalks since there are no sidewalks in the vicinity.",
-          "attachments": []
-        }
-      ],
-      "sfr_items": [
-        {
-          "text": "Zoning Change and Concept Plan for Liberty Place on property described as Lot 1, T.J.",
-          "attachments": [],
-          "keywords": [
-            "lot"
-          ]
-        },
-        {
-          "text": "Approving the zoning change and concept plan to develop six single-family lots on approx. 3.52 acres in accordance with “SF-20A” zoning regulations.",
-          "attachments": [],
-          "keywords": [
-            "single-family",
-            "lot",
-            "SF-",
-            "acre"
-          ]
-        },
-        {
-          "text": "Concept Plan (ZA25-0014) and Preliminary Plat (ZA25-0049) for seven residential lots, ranging in size from approximately 43,600 to 52,900 square feet. No changes to the plat are proposed as part of this extension request.",
-          "attachments": [],
-          "keywords": [
-            "residential",
-            "lot"
-          ]
-        },
-        {
-          "text": "May 6, 2025, A zoning change and concept plan was approved for 7 residential lots (ZA25-0014)",
-          "attachments": [],
-          "keywords": [
-            "residential",
-            "lot"
-          ]
-        },
-        {
-          "text": "August 19, 2025, A preliminary plat was approved for 7 residential lots",
-          "attachments": [],
-          "keywords": [
-            "residential",
-            "lot"
-          ]
-        },
-        {
-          "text": "The future land use designation for the site is “Low Density Residential”.",
-          "attachments": [],
-          "keywords": [
-            "residential",
-            "density"
-          ]
-        }
-      ],
-      "status": "success"
+      "meeting_date": "2026-12-08",
+      "agenda_url": "https://www.cityofsouthlake.com/AgendaCenter/ViewFile/Agenda/_12082026-2375",
+      "items": [],
+      "sfr_items": [],
+      "status": "same agenda center - items shown under P&Z"
     },
     {
       "county": "Tarrant",
@@ -400,11 +272,11 @@
       "county": "Tarrant",
       "city": "Benbrook",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-11-16",
-      "agenda_url": "https://www.benbrook-tx.gov/AgendaCenter/ViewFile/Agenda/_11162026-864",
+      "meeting_date": "",
+      "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "PDF parsed (148 lines) but no rezone/plat/comp plan items"
+      "status": "PDFs found but could not extract text"
     },
     {
       "county": "Tarrant",
@@ -540,18 +412,27 @@
       "county": "Tarrant",
       "city": "Haltom City",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-10-13",
-      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_10132026-662",
-      "items": [],
+      "meeting_date": "2026-12-08",
+      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12082026-684",
+      "items": [
+        {
+          "text": "Consider action on the application of Nicholas Russell creating the Preliminary Plat of",
+          "attachments": []
+        },
+        {
+          "text": "Consider action on the application of Nicholas Russell creating the Final Plat of Airgas",
+          "attachments": []
+        }
+      ],
       "sfr_items": [],
-      "status": "PDF parsed (32 lines) but no rezone/plat/comp plan items"
+      "status": "success"
     },
     {
       "county": "Tarrant",
       "city": "Haltom City",
       "board": "City Council",
       "meeting_date": "2026-12-01",
-      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12012026-683",
+      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12012026-681",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -711,7 +592,7 @@
       "city": "Mesquite",
       "board": "City Council",
       "meeting_date": "2026-12-03",
-      "agenda_url": "https://www.cityofmesquite.com/AgendaCenter/ViewFile/Agenda/_12032026-2328",
+      "agenda_url": "https://www.cityofmesquite.com/AgendaCenter/ViewFile/Agenda/_12032026-2327",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -1193,53 +1074,15 @@
       "county": "Collin",
       "city": "Princeton",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-11-17",
-      "agenda_url": "https://www.princetontx.gov/AgendaCenter/ViewFile/Agenda/_11172026-1782",
-      "items": [],
-      "sfr_items": [],
-      "status": "PDF parsed (20 lines) but no rezone/plat/comp plan items"
-    },
-    {
-      "county": "Collin",
-      "city": "Princeton",
-      "board": "City Council",
-      "meeting_date": "2026-11-23",
-      "agenda_url": "https://www.princetontx.gov/AgendaCenter/ViewFile/Agenda/_11232026-1794",
+      "meeting_date": "2026-12-07",
+      "agenda_url": "https://www.princetontx.gov/AgendaCenter/ViewFile/Agenda/_12072026-1799",
       "items": [
         {
-          "text": "K7. 2026-286 Consider a request by Cope Retail LLC (Mark Cope) to Final Plat approximately 4.099 acres located on the east side of FM 75, south of Monticello Drive and north of East Monte Carlo",
+          "text": "E.2 2026-026 Consider a request for a Preliminary Plat by property owner D. L.",
           "attachments": []
         },
         {
-          "text": "CC Memo- Shoppes At Monticello - Final Plat - 11.23.2026.pdf",
-          "attachments": []
-        },
-        {
-          "text": "Exhibit A - Proposed Final Plat.pdf",
-          "attachments": []
-        },
-        {
-          "text": "Exhibit C - Annotated Final Plat Review.pdf",
-          "attachments": []
-        },
-        {
-          "text": "K8. 2026-285 Consider a request for a Final Plat by KB Home Lone Star, Inc. for Princeton Estates, Phase 2, a residential subdivision consisting of approximately 29.760 acres located at the southeast corner of County Road 456 and South Boorman Lane; and take appropriate action. Presented by Parker McDowell, Planning",
-          "attachments": []
-        },
-        {
-          "text": "CC Memo- Princeton Estates Phase 2 - Final Plat - 11.23.2026.pdf",
-          "attachments": []
-        },
-        {
-          "text": "Exhibit A - Proposed Corrected Final Plat.pdf",
-          "attachments": []
-        },
-        {
-          "text": "K9. 2026-282 Consider a request for a Preliminary Plat by property owner D. L.",
-          "attachments": []
-        },
-        {
-          "text": "CC Memo- Princeton Restaurant Preliminary Plat - 11.23.2026.pdf",
+          "text": "PZ Memo- Princeton Restaurant Preliminary Plat - 12.07.2026.pdf",
           "attachments": []
         },
         {
@@ -1247,77 +1090,37 @@
           "attachments": []
         },
         {
-          "text": "Exhibit C - Annotated Preliminary Plat Review.pdf",
+          "text": "Exhibit B - Annotated Preliminary Plat Review.pdf",
           "attachments": []
         },
         {
-          "text": "Preliminary Plat for approximately 4.768 acres located at the northwest corner of U.S. Highway 380 and Princeton Meadows",
+          "text": "E.3 2026-027 Consider a request to Final Plat by Cope Retail LLC for approximately 4.099 acres located on the east side of FM 75, south of Monticello Drive and north of East Monte Carlo",
           "attachments": []
         },
         {
-          "text": "CC Memo- Christian Heights ASC - Preliminary Plat - 11.23.2026.pdf",
+          "text": "PZ Memo- Shoppes At Monticello - Final Plat - 12.07.2026.pdf",
           "attachments": []
         },
         {
-          "text": "Exhibit A - Proposed Preliminary Plat 10-05-2026 Resubmittal.pdf",
+          "text": "Exhibit A - Proposed Final Plat.pdf",
+          "attachments": []
+        },
+        {
+          "text": "Exhibit B - Annotated Final Plat Review.pdf",
+          "attachments": []
+        },
+        {
+          "text": "E.4 2026-028 Consider a request for a Final Plat by Kimley-Horn for Windmore",
+          "attachments": []
+        },
+        {
+          "text": "PZ Memo- Windmore Phase 5 - Final Plat - 12.07.2026.pdf",
           "attachments": []
         }
       ],
       "sfr_items": [
         {
-          "text": "K7. 2026-286 Consider a request by Cope Retail LLC (Mark Cope) to Final Plat approximately 4.099 acres located on the east side of FM 75, south of Monticello Drive and north of East Monte Carlo",
-          "attachments": [],
-          "keywords": [
-            "acre"
-          ]
-        },
-        {
-          "text": "CC Memo- Shoppes At Monticello - Final Plat - 11.23.2026.pdf",
-          "attachments": [],
-          "keywords": [
-            "PD"
-          ]
-        },
-        {
-          "text": "Exhibit A - Proposed Final Plat.pdf",
-          "attachments": [],
-          "keywords": [
-            "PD"
-          ]
-        },
-        {
-          "text": "Exhibit C - Annotated Final Plat Review.pdf",
-          "attachments": [],
-          "keywords": [
-            "PD"
-          ]
-        },
-        {
-          "text": "K8. 2026-285 Consider a request for a Final Plat by KB Home Lone Star, Inc. for Princeton Estates, Phase 2, a residential subdivision consisting of approximately 29.760 acres located at the southeast corner of County Road 456 and South Boorman Lane; and take appropriate action. Presented by Parker McDowell, Planning",
-          "attachments": [],
-          "keywords": [
-            "residential",
-            "subdivision",
-            "home",
-            "acre"
-          ]
-        },
-        {
-          "text": "CC Memo- Princeton Estates Phase 2 - Final Plat - 11.23.2026.pdf",
-          "attachments": [],
-          "keywords": [
-            "PD"
-          ]
-        },
-        {
-          "text": "Exhibit A - Proposed Corrected Final Plat.pdf",
-          "attachments": [],
-          "keywords": [
-            "PD"
-          ]
-        },
-        {
-          "text": "CC Memo- Princeton Restaurant Preliminary Plat - 11.23.2026.pdf",
+          "text": "PZ Memo- Princeton Restaurant Preliminary Plat - 12.07.2026.pdf",
           "attachments": [],
           "keywords": [
             "PD"
@@ -1331,28 +1134,42 @@
           ]
         },
         {
-          "text": "Exhibit C - Annotated Preliminary Plat Review.pdf",
+          "text": "Exhibit B - Annotated Preliminary Plat Review.pdf",
           "attachments": [],
           "keywords": [
             "PD"
           ]
         },
         {
-          "text": "Preliminary Plat for approximately 4.768 acres located at the northwest corner of U.S. Highway 380 and Princeton Meadows",
+          "text": "E.3 2026-027 Consider a request to Final Plat by Cope Retail LLC for approximately 4.099 acres located on the east side of FM 75, south of Monticello Drive and north of East Monte Carlo",
           "attachments": [],
           "keywords": [
             "acre"
           ]
         },
         {
-          "text": "CC Memo- Christian Heights ASC - Preliminary Plat - 11.23.2026.pdf",
+          "text": "PZ Memo- Shoppes At Monticello - Final Plat - 12.07.2026.pdf",
           "attachments": [],
           "keywords": [
             "PD"
           ]
         },
         {
-          "text": "Exhibit A - Proposed Preliminary Plat 10-05-2026 Resubmittal.pdf",
+          "text": "Exhibit A - Proposed Final Plat.pdf",
+          "attachments": [],
+          "keywords": [
+            "PD"
+          ]
+        },
+        {
+          "text": "Exhibit B - Annotated Final Plat Review.pdf",
+          "attachments": [],
+          "keywords": [
+            "PD"
+          ]
+        },
+        {
+          "text": "PZ Memo- Windmore Phase 5 - Final Plat - 12.07.2026.pdf",
           "attachments": [],
           "keywords": [
             "PD"
@@ -1360,6 +1177,16 @@
         }
       ],
       "status": "success"
+    },
+    {
+      "county": "Collin",
+      "city": "Princeton",
+      "board": "City Council",
+      "meeting_date": "2026-12-02",
+      "agenda_url": "https://www.princetontx.gov/AgendaCenter/ViewFile/Agenda/_12022026-1800",
+      "items": [],
+      "sfr_items": [],
+      "status": "same agenda center - items shown under P&Z"
     },
     {
       "county": "Collin",
@@ -1684,16 +1511,11 @@
       "county": "Denton",
       "city": "Argyle",
       "board": "City Council",
-      "meeting_date": "2026-11-30",
-      "agenda_url": "https://www.argyletx.com/AgendaCenter/ViewFile/Agenda/_11302026-1359",
-      "items": [
-        {
-          "text": "Center District Amendments to the Comprehensive Plan and Future Land Use Plan Map.",
-          "attachments": []
-        }
-      ],
+      "meeting_date": "2026-12-01",
+      "agenda_url": "https://www.argyletx.com/AgendaCenter/ViewFile/Agenda/_12012026-1362",
+      "items": [],
       "sfr_items": [],
-      "status": "success"
+      "status": "same agenda center - items shown under P&Z"
     },
     {
       "county": "Denton",
