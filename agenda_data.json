@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-12-02T09:00:05.144861Z",
+    "last_updated": "2026-12-03T13:33:11.960163Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-03",
-    "total_agenda_items": 52,
-    "total_sfr_items": 34,
+    "cutoff_date": "2026-09-04",
+    "total_agenda_items": 48,
+    "total_sfr_items": 32,
     "total_attachments": 0
   },
   "summaries": [
@@ -163,7 +163,7 @@
       "city": "Bedford",
       "board": "City Council",
       "meeting_date": "2026-11-18",
-      "agenda_url": "https://www.bedfordtx.gov/AgendaCenter/ViewFile/Agenda/_11182026-1638",
+      "agenda_url": "https://www.bedfordtx.gov/AgendaCenter/ViewFile/Agenda/_11182026-1640",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -412,27 +412,18 @@
       "county": "Tarrant",
       "city": "Haltom City",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-12-08",
-      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12082026-684",
-      "items": [
-        {
-          "text": "Consider action on the application of Nicholas Russell creating the Preliminary Plat of",
-          "attachments": []
-        },
-        {
-          "text": "Consider action on the application of Nicholas Russell creating the Final Plat of Airgas",
-          "attachments": []
-        }
-      ],
+      "meeting_date": "",
+      "agenda_url": "",
+      "items": [],
       "sfr_items": [],
-      "status": "success"
+      "status": "could not reach site"
     },
     {
       "county": "Tarrant",
       "city": "Haltom City",
       "board": "City Council",
-      "meeting_date": "2026-12-01",
-      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12012026-681",
+      "meeting_date": "",
+      "agenda_url": "",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -2080,64 +2071,42 @@
       "county": "Rockwall",
       "city": "Royse City",
       "board": "City Council",
-      "meeting_date": "2026-11-10",
-      "agenda_url": "https://www.roysecity.com/AgendaCenter/ViewFile/Agenda/_11102026-667",
+      "meeting_date": "2026-12-08",
+      "agenda_url": "https://www.roysecity.com/AgendaCenter/ViewFile/Agenda/_12082026-671",
       "items": [
         {
-          "text": "Approve a 30-day extension for a preliminary plat for The Anderson Block A, Lot 1- [APPROVED]",
+          "text": "Approve a final plat for Lots 1 and 2 of the Camacho/Segura Addition, consisting of [APPROVED]",
           "attachments": []
         },
         {
-          "text": "Approve a 30-day extension for a final plat for Lots 1 and 2 of the Camacho/Segura [APPROVED]",
+          "text": "Approve a final plat of the Erby Campbell Retail Center Lot 1R, consisting of +/- [APPROVED]",
           "attachments": []
         },
         {
-          "text": "Approve a 30-day extension for a final plat of the Erby Campbell Retail Center Lot [APPROVED]",
-          "attachments": []
-        },
-        {
-          "text": "Approve a preliminary plat for Verandah Phase 12 consisting of +/- 2.3 acres situated in the Joseph Prewitt Survey Abstract No. 851 Verandah Municipal Utility [APPROVED]",
-          "attachments": []
-        },
-        {
-          "text": "Approve a preliminary plat of Clearview Ranch Phase 3 South, consisting of +/- 32.9 acres, situated in the John W Foote Survey, Abstract No.333 and the Russell [APPROVED]",
+          "text": "Approve a preliminary plat for The Anderson Block A, Lot 1-4, being a portion of [APPROVED]",
           "attachments": []
         }
       ],
       "sfr_items": [
         {
-          "text": "Approve a 30-day extension for a preliminary plat for The Anderson Block A, Lot 1- [APPROVED]",
+          "text": "Approve a final plat for Lots 1 and 2 of the Camacho/Segura Addition, consisting of [APPROVED]",
           "attachments": [],
           "keywords": [
             "lot"
           ]
         },
         {
-          "text": "Approve a 30-day extension for a final plat for Lots 1 and 2 of the Camacho/Segura [APPROVED]",
+          "text": "Approve a final plat of the Erby Campbell Retail Center Lot 1R, consisting of +/- [APPROVED]",
           "attachments": [],
           "keywords": [
             "lot"
           ]
         },
         {
-          "text": "Approve a 30-day extension for a final plat of the Erby Campbell Retail Center Lot [APPROVED]",
+          "text": "Approve a preliminary plat for The Anderson Block A, Lot 1-4, being a portion of [APPROVED]",
           "attachments": [],
           "keywords": [
             "lot"
-          ]
-        },
-        {
-          "text": "Approve a preliminary plat for Verandah Phase 12 consisting of +/- 2.3 acres situated in the Joseph Prewitt Survey Abstract No. 851 Verandah Municipal Utility [APPROVED]",
-          "attachments": [],
-          "keywords": [
-            "acre"
-          ]
-        },
-        {
-          "text": "Approve a preliminary plat of Clearview Ranch Phase 3 South, consisting of +/- 32.9 acres, situated in the John W Foote Survey, Abstract No.333 and the Russell [APPROVED]",
-          "attachments": [],
-          "keywords": [
-            "acre"
           ]
         }
       ],
@@ -2171,7 +2140,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "could not reach site"
+      "status": "no recent agenda PDFs found"
     },
     {
       "county": "Kaufman",
