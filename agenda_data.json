@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-12-03T13:33:11.960163Z",
+    "last_updated": "2026-12-04T20:08:50.029383Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-04",
-    "total_agenda_items": 48,
-    "total_sfr_items": 32,
+    "cutoff_date": "2026-09-05",
+    "total_agenda_items": 68,
+    "total_sfr_items": 40,
     "total_attachments": 0
   },
   "summaries": [
@@ -152,11 +152,146 @@
       "county": "Tarrant",
       "city": "Bedford",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-11-07",
-      "agenda_url": "https://www.bedfordtx.gov/AgendaCenter/ViewFile/Agenda/_11072026-1635",
-      "items": [],
-      "sfr_items": [],
-      "status": "PDF parsed (9 lines) but no rezone/plat/comp plan items"
+      "meeting_date": "2026-12-10",
+      "agenda_url": "https://www.bedfordtx.gov/AgendaCenter/ViewFile/Agenda/_12102026-1642",
+      "items": [
+        {
+          "text": "Conduct a public hearing and consider making a recommendation to City Council regarding a rezoning of approximately 7.356 acres of property described as Emerald Oaks Addition 38",
+          "attachments": []
+        },
+        {
+          "text": "Residential Single-Family Detached. The property is generally located west of Murphy Drive, across from Coble Court and Second Street (ZC-26-1).",
+          "attachments": []
+        },
+        {
+          "text": "Council regarding a rezoning of approximately 7.356 acres of property described as Emerald Oaks Addition 44 Residential Lots with 1 Open Space",
+          "attachments": []
+        },
+        {
+          "text": "Coble Court and Second Street. (ZC-26-1)",
+          "attachments": []
+        },
+        {
+          "text": "Chairman Emery introduced the item and recognized Marah Aqqad to present on the zoning change application.",
+          "attachments": []
+        },
+        {
+          "text": "Mrs. Aqqad presented on the zoning change application, detailing the proposal, the alternate standards submitted, and the currently adopted Zoning Ordinance.",
+          "attachments": []
+        },
+        {
+          "text": "Zoning Change No. ZC-26-1",
+          "attachments": []
+        },
+        {
+          "text": "Agenda Caption: Conduct a public hearing and consider making a recommendation to City Council regarding a rezoning of approximately 7.356 acres of property described as",
+          "attachments": []
+        },
+        {
+          "text": "Coble Court and Second Street (ZC-26-1).",
+          "attachments": []
+        },
+        {
+          "text": "Summary of Request: The applicant requests rezoning of approximately 7.356 acres to “MD-3” Medium-",
+          "attachments": []
+        },
+        {
+          "text": "In addition, the Zoning Ordinance requires a site plan to be submitted that illustrates the layout of the proposed development. If the zoning change is approved, the site plan becomes a part of the adopted zoning ordinance, and the plat for the property would be required to match the site plan approved with the zoning change. The zoning ordinance requires the site plan to ensure the site design meets the goals of the community.",
+          "attachments": []
+        },
+        {
+          "text": "Requirements: The Tree Preservation Ordinance requires a tree mitigation plan to be submitted at the Preliminary Plat stage. The applicant has provided a tree inventory table and mitigation schedule for the proposed Emerald Oaks development identifying",
+          "attachments": []
+        },
+        {
+          "text": "Analysis: The City of Bedford Comprehensive Plan, adopted in September 2024, identifies the subject property as Suburban Neighborhood on the Future Land Use Map.",
+          "attachments": []
+        },
+        {
+          "text": "Staff Findings : All zoning change applications require action by the Planning and Zoning",
+          "attachments": []
+        },
+        {
+          "text": "Commission before City Council can make their final determination on the request. Staff find the following facts to exist with the proposed zoning change: [APPROVED]",
+          "attachments": []
+        },
+        {
+          "text": "Comprehensive Plan, which identifies a typical of three to eight dwelling units",
+          "attachments": []
+        },
+        {
+          "text": "The proposed zoning change extends the existing MD-3 zoning on two of the subject properties across the assembled development area, providing a unified zoning classification for the proposed subdivision.",
+          "attachments": []
+        },
+        {
+          "text": "Staff recommend approval of the zoning change application as submitted.",
+          "attachments": []
+        }
+      ],
+      "sfr_items": [
+        {
+          "text": "Conduct a public hearing and consider making a recommendation to City Council regarding a rezoning of approximately 7.356 acres of property described as Emerald Oaks Addition 38",
+          "attachments": [],
+          "keywords": [
+            "acre"
+          ]
+        },
+        {
+          "text": "Residential Single-Family Detached. The property is generally located west of Murphy Drive, across from Coble Court and Second Street (ZC-26-1).",
+          "attachments": [],
+          "keywords": [
+            "single-family",
+            "residential",
+            "detached"
+          ]
+        },
+        {
+          "text": "Council regarding a rezoning of approximately 7.356 acres of property described as Emerald Oaks Addition 44 Residential Lots with 1 Open Space",
+          "attachments": [],
+          "keywords": [
+            "residential",
+            "lot",
+            "acre"
+          ]
+        },
+        {
+          "text": "Agenda Caption: Conduct a public hearing and consider making a recommendation to City Council regarding a rezoning of approximately 7.356 acres of property described as",
+          "attachments": [],
+          "keywords": [
+            "acre"
+          ]
+        },
+        {
+          "text": "Summary of Request: The applicant requests rezoning of approximately 7.356 acres to “MD-3” Medium-",
+          "attachments": [],
+          "keywords": [
+            "acre"
+          ]
+        },
+        {
+          "text": "In addition, the Zoning Ordinance requires a site plan to be submitted that illustrates the layout of the proposed development. If the zoning change is approved, the site plan becomes a part of the adopted zoning ordinance, and the plat for the property would be required to match the site plan approved with the zoning change. The zoning ordinance requires the site plan to ensure the site design meets the goals of the community.",
+          "attachments": [],
+          "keywords": [
+            "unit"
+          ]
+        },
+        {
+          "text": "Comprehensive Plan, which identifies a typical of three to eight dwelling units",
+          "attachments": [],
+          "keywords": [
+            "dwelling",
+            "unit"
+          ]
+        },
+        {
+          "text": "The proposed zoning change extends the existing MD-3 zoning on two of the subject properties across the assembled development area, providing a unified zoning classification for the proposed subdivision.",
+          "attachments": [],
+          "keywords": [
+            "subdivision"
+          ]
+        }
+      ],
+      "status": "success"
     },
     {
       "county": "Tarrant",
@@ -356,7 +491,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "no recent agenda PDFs found"
+      "status": "could not reach site"
     },
     {
       "county": "Tarrant",
@@ -412,18 +547,27 @@
       "county": "Tarrant",
       "city": "Haltom City",
       "board": "Planning & Zoning",
-      "meeting_date": "",
-      "agenda_url": "",
-      "items": [],
+      "meeting_date": "2026-12-08",
+      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12082026-684",
+      "items": [
+        {
+          "text": "Consider action on the application of Nicholas Russell creating the Preliminary Plat of",
+          "attachments": []
+        },
+        {
+          "text": "Consider action on the application of Nicholas Russell creating the Final Plat of Airgas",
+          "attachments": []
+        }
+      ],
       "sfr_items": [],
-      "status": "could not reach site"
+      "status": "success"
     },
     {
       "county": "Tarrant",
       "city": "Haltom City",
       "board": "City Council",
-      "meeting_date": "",
-      "agenda_url": "",
+      "meeting_date": "2026-12-03",
+      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12032026-682",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -2140,7 +2284,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "no recent agenda PDFs found"
+      "status": "could not reach site"
     },
     {
       "county": "Kaufman",
