@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T00:47:31.309180Z",
+    "last_updated": "2026-12-08T22:45:49.606012Z",
     "cities_scanned": 98,
     "cutoff_date": "2026-09-09",
-    "total_agenda_items": 70,
+    "total_agenda_items": 72,
     "total_sfr_items": 42,
     "total_attachments": 0
   },
@@ -92,18 +92,18 @@
       "county": "Tarrant",
       "city": "Southlake",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-12-08",
-      "agenda_url": "https://www.cityofsouthlake.com/AgendaCenter/ViewFile/Agenda/_12082026-2375",
+      "meeting_date": "2026-12-14",
+      "agenda_url": "https://www.cityofsouthlake.com/AgendaCenter/ViewFile/Agenda/_12142026-2379",
       "items": [],
       "sfr_items": [],
-      "status": "PDF parsed (21 lines) but no rezone/plat/comp plan items"
+      "status": "PDF parsed (17 lines) but no rezone/plat/comp plan items"
     },
     {
       "county": "Tarrant",
       "city": "Southlake",
       "board": "City Council",
-      "meeting_date": "2026-12-08",
-      "agenda_url": "https://www.cityofsouthlake.com/AgendaCenter/ViewFile/Agenda/_12082026-2375",
+      "meeting_date": "2026-12-14",
+      "agenda_url": "https://www.cityofsouthlake.com/AgendaCenter/ViewFile/Agenda/_12142026-2379",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -407,18 +407,18 @@
       "county": "Tarrant",
       "city": "Benbrook",
       "board": "Planning & Zoning",
-      "meeting_date": "",
-      "agenda_url": "",
+      "meeting_date": "2026-12-14",
+      "agenda_url": "https://www.benbrook-tx.gov/AgendaCenter/ViewFile/Agenda/_12142026-875",
       "items": [],
       "sfr_items": [],
-      "status": "PDFs found but could not extract text"
+      "status": "PDF parsed (136 lines) but no rezone/plat/comp plan items"
     },
     {
       "county": "Tarrant",
       "city": "Benbrook",
       "board": "City Council",
-      "meeting_date": "",
-      "agenda_url": "",
+      "meeting_date": "2026-12-14",
+      "agenda_url": "https://www.benbrook-tx.gov/AgendaCenter/ViewFile/Agenda/_12142026-875",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -566,8 +566,8 @@
       "county": "Tarrant",
       "city": "Haltom City",
       "board": "City Council",
-      "meeting_date": "2026-12-03",
-      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12032026-682",
+      "meeting_date": "2026-12-07",
+      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12072026-686",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -1646,11 +1646,20 @@
       "county": "Denton",
       "city": "Argyle",
       "board": "City Council",
-      "meeting_date": "2026-12-01",
-      "agenda_url": "https://www.argyletx.com/AgendaCenter/ViewFile/Agenda/_12012026-1362",
-      "items": [],
+      "meeting_date": "2026-12-14",
+      "agenda_url": "https://www.argyletx.com/AgendaCenter/ViewFile/Agenda/_12142026-1367",
+      "items": [
+        {
+          "text": "Hold a public hearing and consider action on Ordinance 2026-61 for an ordinance amendment (FLUP-26-004) to the Future Land Use Plan map and the Town of Argyle",
+          "attachments": []
+        },
+        {
+          "text": "Comprehensive Plan adopted June 17, 2024, as Ordinance 2024-17, and amended by",
+          "attachments": []
+        }
+      ],
       "sfr_items": [],
-      "status": "same agenda center - items shown under P&Z"
+      "status": "success"
     },
     {
       "county": "Denton",
