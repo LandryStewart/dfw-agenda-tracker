@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-12-06T19:32:37.251922Z",
+    "last_updated": "2026-12-08T00:47:31.309180Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-07",
-    "total_agenda_items": 68,
-    "total_sfr_items": 40,
+    "cutoff_date": "2026-09-09",
+    "total_agenda_items": 70,
+    "total_sfr_items": 42,
     "total_attachments": 0
   },
   "summaries": [
@@ -36,7 +36,7 @@
       "agenda_url": "https://fortworthtexas.legistar.com/Calendar.aspx",
       "items": [],
       "sfr_items": [],
-      "status": "no recent matching meetings found"
+      "status": "could not reach site"
     },
     {
       "county": "Tarrant",
@@ -780,7 +780,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "no recent agenda PDFs found"
+      "status": "could not reach site"
     },
     {
       "county": "Dallas",
@@ -1317,8 +1317,8 @@
       "county": "Collin",
       "city": "Princeton",
       "board": "City Council",
-      "meeting_date": "2026-12-02",
-      "agenda_url": "https://www.princetontx.gov/AgendaCenter/ViewFile/Agenda/_12022026-1800",
+      "meeting_date": "2026-12-05",
+      "agenda_url": "https://www.princetontx.gov/AgendaCenter/ViewFile/Agenda/_12052026-1796",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -1891,21 +1891,44 @@
       "county": "Denton",
       "city": "Cross Roads",
       "board": "City Council",
-      "meeting_date": "2026-10-19",
-      "agenda_url": "https://www.crossroadstx.gov/AgendaCenter/ViewFile/Agenda/_10192026-65",
+      "meeting_date": "2026-12-14",
+      "agenda_url": "https://www.crossroadstx.gov/AgendaCenter/ViewFile/Agenda/_12142026-70",
       "items": [
         {
-          "text": "Discuss, consider, and act on a recommendation to the Town Council on a final plat application for a 146.78 acre parcel located at 2500 Naylor Road, Cross Roads,",
+          "text": "Discuss, consider, and act on a recommendation to the Town Council on a final plat application for a 59.18 acre parcel located at the northwest corner of New Hope and",
           "attachments": []
         },
         {
-          "text": "Denton County, Texas. The purpose of this final plat is to add a parcel to the previously approved plat for DISD HS 5 that was approved in 2024. (Permit # 2912) (page 87)",
+          "text": "Fishtrap Roads, Cross Roads, Denton County, Texas. The purpose of this final plat is to add two lots to the previously approved plat for the New Hope subdivision that was approved in 2025. (Permit # 2914) (page 72)",
+          "attachments": []
+        },
+        {
+          "text": "Discuss, consider, and act on a recommendation to the Town Council on a preliminary plat application for a 16.78 acre parcel located at the southwest corner of US 380 and",
+          "attachments": []
+        },
+        {
+          "text": "Naylor Roads, Cross Roads, Denton County, Texas. The purpose of this preliminary plat is to subdivide the property for commercial development. (Permit # 2915) (page 75)",
           "attachments": []
         }
       ],
       "sfr_items": [
         {
-          "text": "Discuss, consider, and act on a recommendation to the Town Council on a final plat application for a 146.78 acre parcel located at 2500 Naylor Road, Cross Roads,",
+          "text": "Discuss, consider, and act on a recommendation to the Town Council on a final plat application for a 59.18 acre parcel located at the northwest corner of New Hope and",
+          "attachments": [],
+          "keywords": [
+            "acre"
+          ]
+        },
+        {
+          "text": "Fishtrap Roads, Cross Roads, Denton County, Texas. The purpose of this final plat is to add two lots to the previously approved plat for the New Hope subdivision that was approved in 2025. (Permit # 2914) (page 72)",
+          "attachments": [],
+          "keywords": [
+            "subdivision",
+            "lot"
+          ]
+        },
+        {
+          "text": "Discuss, consider, and act on a recommendation to the Town Council on a preliminary plat application for a 16.78 acre parcel located at the southwest corner of US 380 and",
           "attachments": [],
           "keywords": [
             "acre"
@@ -2284,7 +2307,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "no recent agenda PDFs found"
+      "status": "could not reach site"
     },
     {
       "county": "Kaufman",
