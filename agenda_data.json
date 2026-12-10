@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-12-08T22:45:49.606012Z",
+    "last_updated": "2026-12-10T01:44:57.766123Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-09",
-    "total_agenda_items": 72,
-    "total_sfr_items": 42,
+    "cutoff_date": "2026-09-11",
+    "total_agenda_items": 84,
+    "total_sfr_items": 50,
     "total_attachments": 0
   },
   "summaries": [
@@ -36,7 +36,7 @@
       "agenda_url": "https://fortworthtexas.legistar.com/Calendar.aspx",
       "items": [],
       "sfr_items": [],
-      "status": "could not reach site"
+      "status": "no recent matching meetings found"
     },
     {
       "county": "Tarrant",
@@ -298,7 +298,7 @@
       "city": "Bedford",
       "board": "City Council",
       "meeting_date": "2026-11-18",
-      "agenda_url": "https://www.bedfordtx.gov/AgendaCenter/ViewFile/Agenda/_11182026-1640",
+      "agenda_url": "https://www.bedfordtx.gov/AgendaCenter/ViewFile/Agenda/_11182026-1639",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -566,8 +566,8 @@
       "county": "Tarrant",
       "city": "Haltom City",
       "board": "City Council",
-      "meeting_date": "2026-12-07",
-      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12072026-686",
+      "meeting_date": "2026-12-14",
+      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12142026-687",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -716,11 +716,80 @@
       "county": "Dallas",
       "city": "Mesquite",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-12-03",
-      "agenda_url": "https://www.cityofmesquite.com/AgendaCenter/ViewFile/Agenda/_12032026-2328",
-      "items": [],
-      "sfr_items": [],
-      "status": "PDF parsed (34 lines) but no rezone/plat/comp plan items"
+      "meeting_date": "2026-12-14",
+      "agenda_url": "https://www.cityofmesquite.com/AgendaCenter/ViewFile/Agenda/_12142026-2331",
+      "items": [
+        {
+          "text": "COMPREHENSIVE PLAN AMENDMENT",
+          "attachments": []
+        },
+        {
+          "text": "Comprehensive Plan, adopted October 7, 2019, as amended, by adopting the North Gus Thomasson",
+          "attachments": []
+        },
+        {
+          "text": "0466 submitted by Permitted Development, LLC, on behalf of Burhaan Nadeem for a zoning change from Planned Development Ordinance No. 2590 to Planned Development – Commercial to allow a multi-tenant commercial development with uses permitted in the Commercial zoning district and modified development standards, located at 1300 E US Highway 80. [APPROVED]",
+          "attachments": []
+        },
+        {
+          "text": "0468 submitted by Permitted Development, LLC, on behalf of Take 5 Oil Change for a zoning change from Commercial within the MA/RE Overlay to Planned Development–Commercial, with modified development standards, to allow minor auto repair either by right or through a Conditional Use Permit, located at 1740 Military Parkway. [APPROVED]",
+          "attachments": []
+        },
+        {
+          "text": "0470 submitted by Mesquite ISD for a zoning change from Single Family Residential and Duplex [APPROVED]",
+          "attachments": []
+        },
+        {
+          "text": "0471 submitted by Mesquite ISD for a zoning change from R-3 Single Family Residential to R-3 [APPROVED]",
+          "attachments": []
+        },
+        {
+          "text": "0472 submitted by Nancy Juarez on behalf of Dhaliwal Pharmaceutical Labs for a zoning change from",
+          "attachments": []
+        },
+        {
+          "text": "0473 submitted by Martin Flores for a zoning change from Truman Heights – Commercial to Truman",
+          "attachments": []
+        },
+        {
+          "text": "0477 submitted by Halff Associates, Inc., for a zoning change from Agricultural, Planned",
+          "attachments": []
+        }
+      ],
+      "sfr_items": [
+        {
+          "text": "0466 submitted by Permitted Development, LLC, on behalf of Burhaan Nadeem for a zoning change from Planned Development Ordinance No. 2590 to Planned Development – Commercial to allow a multi-tenant commercial development with uses permitted in the Commercial zoning district and modified development standards, located at 1300 E US Highway 80. [APPROVED]",
+          "attachments": [],
+          "keywords": [
+            "planned development"
+          ]
+        },
+        {
+          "text": "0468 submitted by Permitted Development, LLC, on behalf of Take 5 Oil Change for a zoning change from Commercial within the MA/RE Overlay to Planned Development–Commercial, with modified development standards, to allow minor auto repair either by right or through a Conditional Use Permit, located at 1740 Military Parkway. [APPROVED]",
+          "attachments": [],
+          "keywords": [
+            "planned development"
+          ]
+        },
+        {
+          "text": "0470 submitted by Mesquite ISD for a zoning change from Single Family Residential and Duplex [APPROVED]",
+          "attachments": [],
+          "keywords": [
+            "single family",
+            "residential"
+          ]
+        },
+        {
+          "text": "0471 submitted by Mesquite ISD for a zoning change from R-3 Single Family Residential to R-3 [APPROVED]",
+          "attachments": [],
+          "keywords": [
+            "single family",
+            "residential",
+            "R-3"
+          ]
+        }
+      ],
+      "status": "success"
     },
     {
       "county": "Dallas",
@@ -780,7 +849,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "could not reach site"
+      "status": "no recent agenda PDFs found"
     },
     {
       "county": "Dallas",
@@ -1317,11 +1386,76 @@
       "county": "Collin",
       "city": "Princeton",
       "board": "City Council",
-      "meeting_date": "2026-12-05",
-      "agenda_url": "https://www.princetontx.gov/AgendaCenter/ViewFile/Agenda/_12052026-1796",
-      "items": [],
-      "sfr_items": [],
-      "status": "same agenda center - items shown under P&Z"
+      "meeting_date": "2026-12-14",
+      "agenda_url": "https://www.princetontx.gov/AgendaCenter/ViewFile/Agenda/_12142026-1802",
+      "items": [
+        {
+          "text": "Princeton 9, LLC (Jessica Hernandez) to rezone 1.49 acres property located at the Northeast corner of S. Beauchamp Blvd and Myrick Lane in Princeton Business Park from",
+          "attachments": []
+        },
+        {
+          "text": "M9. 2026-296 Consider a request for a Preliminary Plat by property owner D. L.",
+          "attachments": []
+        },
+        {
+          "text": "CC Memo - Princeton Restaurant Preliminary Plat - 12.14.2026.pdf",
+          "attachments": []
+        },
+        {
+          "text": "M11. 2026-298 Consider a request to Final Plat by Cope Retail LLC for approximately 4.099 acres located on the east side of FM 75, south of Monticello Drive and north of East Monte Carlo",
+          "attachments": []
+        },
+        {
+          "text": "CC Memo - Shoppes at Monticello Final Plat - 12.14.2026.pdf",
+          "attachments": []
+        },
+        {
+          "text": "M12. 2026-299 Consider a request for a Final Plat by Kimley-Horn for Windmore",
+          "attachments": []
+        },
+        {
+          "text": "CC Memo-Windmore Phase 5 Final Plat - 12.14.2026.pdf",
+          "attachments": []
+        }
+      ],
+      "sfr_items": [
+        {
+          "text": "Princeton 9, LLC (Jessica Hernandez) to rezone 1.49 acres property located at the Northeast corner of S. Beauchamp Blvd and Myrick Lane in Princeton Business Park from",
+          "attachments": [],
+          "keywords": [
+            "acre"
+          ]
+        },
+        {
+          "text": "CC Memo - Princeton Restaurant Preliminary Plat - 12.14.2026.pdf",
+          "attachments": [],
+          "keywords": [
+            "PD"
+          ]
+        },
+        {
+          "text": "M11. 2026-298 Consider a request to Final Plat by Cope Retail LLC for approximately 4.099 acres located on the east side of FM 75, south of Monticello Drive and north of East Monte Carlo",
+          "attachments": [],
+          "keywords": [
+            "acre"
+          ]
+        },
+        {
+          "text": "CC Memo - Shoppes at Monticello Final Plat - 12.14.2026.pdf",
+          "attachments": [],
+          "keywords": [
+            "PD"
+          ]
+        },
+        {
+          "text": "CC Memo-Windmore Phase 5 Final Plat - 12.14.2026.pdf",
+          "attachments": [],
+          "keywords": [
+            "PD"
+          ]
+        }
+      ],
+      "status": "success"
     },
     {
       "county": "Collin",
@@ -1950,43 +2084,28 @@
       "county": "Denton",
       "city": "Oak Point",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-12-01",
-      "agenda_url": "https://www.oakpointtexas.com/AgendaCenter/ViewFile/Agenda/_12012026-639",
+      "meeting_date": "2026-12-15",
+      "agenda_url": "https://www.oakpointtexas.com/AgendaCenter/ViewFile/Agenda/_12152026-641",
       "items": [
         {
-          "text": "Section 551.042 of the Government Code, a representative of City staff or the Planning and Zoning Commission may respond with either a statement of specific factual information relating to the inquiry or a recitation of existing policy in response to the inquiry. a. Approve the November 3, 2026 Planning and Zoning Commission Meeting Minutes. (City b. McCormick Road Update. (Director of Community Development) c. Consideration of a request to Vacate Final Plat known as “48 OAKS TOWNHOMES ADDITION” and approve a new Final Plat of “MRG Office Park” being 4.57 acres in the M. Jones Survey,",
+          "text": "This agenda item provides an opportunity for citizens to address the Comprehensive Plan Steering Committee on any matter that is not posted on the agenda, as well as specific agenda items. The Comprehensive Plan Steering Committee will hear comments on specific agenda items that are listed as public hearings prior to the Comprehensive Plan Steering Committee addressing those items. The",
           "attachments": []
         },
         {
-          "text": "SUBJECT: Requested Plat Vacation and Final Plat for 201 Lloyds Road",
+          "text": "Comprehensive Plan Steering Committee is not permitted to take action or engage in any discussion on presentations or inquiries concerning an item not listed on the agenda. However, in accordance with Section 551.042 of the Government Code, a representative of City staff or the Comprehensive Plan Steering Committee may respond with either a statement of specific factual information relating to the inquiry or a recitation of existing policy in response to the inquiry.",
           "attachments": []
         },
         {
-          "text": "Final Plat was arranged for 48 lots for Townhomes. In October, the property was purchased by a different ownership group with the intention of changing the property use to commercial.",
-          "attachments": []
-        },
-        {
-          "text": "Staff recommend the Commission approve the Plat Vacation and subsequent Final Plat.",
+          "text": "The Comprehensive Plan Steering Committee of the City of Oak Point, Texas, reserves the right to meet in a closed session on any item listed on this Agenda should the need arise, pursuant to authorization by Texas Government Code, Sections 551.071 (consultation with attorney), 551.072 (deliberations about real property), 551.073 (deliberations about gifts and donations), 551.074 (personnel matters),",
           "attachments": []
         }
       ],
       "sfr_items": [
         {
-          "text": "Section 551.042 of the Government Code, a representative of City staff or the Planning and Zoning Commission may respond with either a statement of specific factual information relating to the inquiry or a recitation of existing policy in response to the inquiry. a. Approve the November 3, 2026 Planning and Zoning Commission Meeting Minutes. (City b. McCormick Road Update. (Director of Community Development) c. Consideration of a request to Vacate Final Plat known as “48 OAKS TOWNHOMES ADDITION” and approve a new Final Plat of “MRG Office Park” being 4.57 acres in the M. Jones Survey,",
+          "text": "This agenda item provides an opportunity for citizens to address the Comprehensive Plan Steering Committee on any matter that is not posted on the agenda, as well as specific agenda items. The Comprehensive Plan Steering Committee will hear comments on specific agenda items that are listed as public hearings prior to the Comprehensive Plan Steering Committee addressing those items. The",
           "attachments": [],
           "keywords": [
-            "home",
-            "acre",
-            "unit",
-            "PD"
-          ]
-        },
-        {
-          "text": "Final Plat was arranged for 48 lots for Townhomes. In October, the property was purchased by a different ownership group with the intention of changing the property use to commercial.",
-          "attachments": [],
-          "keywords": [
-            "lot",
-            "home"
+            "unit"
           ]
         }
       ],
@@ -1996,24 +2115,11 @@
       "county": "Denton",
       "city": "Oak Point",
       "board": "City Council",
-      "meeting_date": "2026-11-18",
-      "agenda_url": "https://www.oakpointtexas.com/AgendaCenter/ViewFile/Agenda/_11182026-637",
-      "items": [
-        {
-          "text": "Presentation and Discussion from Comprehensive Plan Consultant",
-          "attachments": []
-        },
-        {
-          "text": "Comprehensive Plan”. Key topics were “what will the plan cover, Parks and Recreation & Economic",
-          "attachments": []
-        },
-        {
-          "text": "Development in the Comprehensive Plan, How Parks connects to the rest of the plan, how EDC connects to the rest of the plan, project timeline, and the Commission and Corporation rules. After the presentation Martinec answered questions and engaged in discussion with the Parks and",
-          "attachments": []
-        }
-      ],
+      "meeting_date": "2026-12-15",
+      "agenda_url": "https://www.oakpointtexas.com/AgendaCenter/ViewFile/Agenda/_12152026-641",
+      "items": [],
       "sfr_items": [],
-      "status": "success"
+      "status": "same agenda center - items shown under P&Z"
     },
     {
       "county": "Denton",
