@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-12-10T01:44:57.766123Z",
+    "last_updated": "2026-12-11T04:37:55.052068Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-11",
-    "total_agenda_items": 84,
-    "total_sfr_items": 50,
+    "cutoff_date": "2026-09-12",
+    "total_agenda_items": 75,
+    "total_sfr_items": 43,
     "total_attachments": 0
   },
   "summaries": [
@@ -156,7 +156,7 @@
       "agenda_url": "https://www.bedfordtx.gov/AgendaCenter/ViewFile/Agenda/_12102026-1642",
       "items": [
         {
-          "text": "Conduct a public hearing and consider making a recommendation to City Council regarding a rezoning of approximately 7.356 acres of property described as Emerald Oaks Addition 38",
+          "text": "Conduct a public hearing and consider making a recommendation to City Council regarding a rezoning of approximately 7.356 acres of property described as Emerald Oaks Addition 38 [APPROVED]",
           "attachments": []
         },
         {
@@ -180,7 +180,7 @@
           "attachments": []
         },
         {
-          "text": "Zoning Change No. ZC-26-1",
+          "text": "Zoning Change No. ZC-26-1 [APPROVED]",
           "attachments": []
         },
         {
@@ -212,7 +212,7 @@
           "attachments": []
         },
         {
-          "text": "Commission before City Council can make their final determination on the request. Staff find the following facts to exist with the proposed zoning change: [APPROVED]",
+          "text": "Commission before City Council can make their final determination on the request. Staff find the following facts to exist with the proposed zoning change:",
           "attachments": []
         },
         {
@@ -220,7 +220,7 @@
           "attachments": []
         },
         {
-          "text": "The proposed zoning change extends the existing MD-3 zoning on two of the subject properties across the assembled development area, providing a unified zoning classification for the proposed subdivision.",
+          "text": "The proposed zoning change extends the existing MD-3 zoning on two of the subject properties across the assembled development area, providing a unified zoning classification for the proposed subdivision. [APPROVED]",
           "attachments": []
         },
         {
@@ -230,7 +230,7 @@
       ],
       "sfr_items": [
         {
-          "text": "Conduct a public hearing and consider making a recommendation to City Council regarding a rezoning of approximately 7.356 acres of property described as Emerald Oaks Addition 38",
+          "text": "Conduct a public hearing and consider making a recommendation to City Council regarding a rezoning of approximately 7.356 acres of property described as Emerald Oaks Addition 38 [APPROVED]",
           "attachments": [],
           "keywords": [
             "acre"
@@ -284,7 +284,7 @@
           ]
         },
         {
-          "text": "The proposed zoning change extends the existing MD-3 zoning on two of the subject properties across the assembled development area, providing a unified zoning classification for the proposed subdivision.",
+          "text": "The proposed zoning change extends the existing MD-3 zoning on two of the subject properties across the assembled development area, providing a unified zoning classification for the proposed subdivision. [APPROVED]",
           "attachments": [],
           "keywords": [
             "subdivision"
@@ -566,8 +566,8 @@
       "county": "Tarrant",
       "city": "Haltom City",
       "board": "City Council",
-      "meeting_date": "2026-12-14",
-      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12142026-687",
+      "meeting_date": "2026-12-15",
+      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12152026-689",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -1386,76 +1386,11 @@
       "county": "Collin",
       "city": "Princeton",
       "board": "City Council",
-      "meeting_date": "2026-12-14",
-      "agenda_url": "https://www.princetontx.gov/AgendaCenter/ViewFile/Agenda/_12142026-1802",
-      "items": [
-        {
-          "text": "Princeton 9, LLC (Jessica Hernandez) to rezone 1.49 acres property located at the Northeast corner of S. Beauchamp Blvd and Myrick Lane in Princeton Business Park from",
-          "attachments": []
-        },
-        {
-          "text": "M9. 2026-296 Consider a request for a Preliminary Plat by property owner D. L.",
-          "attachments": []
-        },
-        {
-          "text": "CC Memo - Princeton Restaurant Preliminary Plat - 12.14.2026.pdf",
-          "attachments": []
-        },
-        {
-          "text": "M11. 2026-298 Consider a request to Final Plat by Cope Retail LLC for approximately 4.099 acres located on the east side of FM 75, south of Monticello Drive and north of East Monte Carlo",
-          "attachments": []
-        },
-        {
-          "text": "CC Memo - Shoppes at Monticello Final Plat - 12.14.2026.pdf",
-          "attachments": []
-        },
-        {
-          "text": "M12. 2026-299 Consider a request for a Final Plat by Kimley-Horn for Windmore",
-          "attachments": []
-        },
-        {
-          "text": "CC Memo-Windmore Phase 5 Final Plat - 12.14.2026.pdf",
-          "attachments": []
-        }
-      ],
-      "sfr_items": [
-        {
-          "text": "Princeton 9, LLC (Jessica Hernandez) to rezone 1.49 acres property located at the Northeast corner of S. Beauchamp Blvd and Myrick Lane in Princeton Business Park from",
-          "attachments": [],
-          "keywords": [
-            "acre"
-          ]
-        },
-        {
-          "text": "CC Memo - Princeton Restaurant Preliminary Plat - 12.14.2026.pdf",
-          "attachments": [],
-          "keywords": [
-            "PD"
-          ]
-        },
-        {
-          "text": "M11. 2026-298 Consider a request to Final Plat by Cope Retail LLC for approximately 4.099 acres located on the east side of FM 75, south of Monticello Drive and north of East Monte Carlo",
-          "attachments": [],
-          "keywords": [
-            "acre"
-          ]
-        },
-        {
-          "text": "CC Memo - Shoppes at Monticello Final Plat - 12.14.2026.pdf",
-          "attachments": [],
-          "keywords": [
-            "PD"
-          ]
-        },
-        {
-          "text": "CC Memo-Windmore Phase 5 Final Plat - 12.14.2026.pdf",
-          "attachments": [],
-          "keywords": [
-            "PD"
-          ]
-        }
-      ],
-      "status": "success"
+      "meeting_date": "2026-12-16",
+      "agenda_url": "https://www.princetontx.gov/AgendaCenter/ViewFile/Agenda/_12162026-1805",
+      "items": [],
+      "sfr_items": [],
+      "status": "same agenda center - items shown under P&Z"
     },
     {
       "county": "Collin",
@@ -2638,45 +2573,8 @@
       "county": "Wise",
       "city": "Decatur",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-12-01",
-      "agenda_url": "https://www.decaturtx.org/AgendaCenter/ViewFile/Agenda/_12012026-1608",
-      "items": [
-        {
-          "text": "ZC-26-0004 – Public Hearing, Discussion, and make a recommendation to the City Council regarding an ordinance rezoning approximately 0.183-acre tract of land being described as Lot 5R-1, Block 37,",
-          "attachments": []
-        },
-        {
-          "text": "A. FP-26-0004 – Recommend that the City Council approve the Final Plat application for an approximately 2.76-acre tract of land, Quick Al’s Addition, Lot 1, Block 1, in the City of",
-          "attachments": []
-        }
-      ],
-      "sfr_items": [
-        {
-          "text": "ZC-26-0004 – Public Hearing, Discussion, and make a recommendation to the City Council regarding an ordinance rezoning approximately 0.183-acre tract of land being described as Lot 5R-1, Block 37,",
-          "attachments": [],
-          "keywords": [
-            "lot",
-            "acre",
-            "R-1"
-          ]
-        },
-        {
-          "text": "A. FP-26-0004 – Recommend that the City Council approve the Final Plat application for an approximately 2.76-acre tract of land, Quick Al’s Addition, Lot 1, Block 1, in the City of",
-          "attachments": [],
-          "keywords": [
-            "lot",
-            "acre"
-          ]
-        }
-      ],
-      "status": "success"
-    },
-    {
-      "county": "Wise",
-      "city": "Decatur",
-      "board": "City Council",
-      "meeting_date": "2026-11-23",
-      "agenda_url": "https://www.decaturtx.org/AgendaCenter/ViewFile/Agenda/_11232026-1607",
+      "meeting_date": "2026-12-14",
+      "agenda_url": "https://www.decaturtx.org/AgendaCenter/ViewFile/Agenda/_12142026-1613",
       "items": [
         {
           "text": "Development Services Director, or their designee, determines that specific improvements are unsafe, constitute a public nuisance, contain hazardous materials requiring removal, or cannot reasonably be reused or redeveloped in a manner consistent with the City of Decatur Comprehensive Plan, applicable zoning regulations, or the character of surrounding land uses, the",
@@ -2685,6 +2583,16 @@
       ],
       "sfr_items": [],
       "status": "success"
+    },
+    {
+      "county": "Wise",
+      "city": "Decatur",
+      "board": "City Council",
+      "meeting_date": "2026-12-14",
+      "agenda_url": "https://www.decaturtx.org/AgendaCenter/ViewFile/Agenda/_12142026-1610",
+      "items": [],
+      "sfr_items": [],
+      "status": "same agenda center - items shown under P&Z"
     },
     {
       "county": "Wise",
