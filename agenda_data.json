@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-13T03:03:13.363729Z",
+    "last_updated": "2026-12-14T02:48:54.838114Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-14",
+    "cutoff_date": "2026-09-15",
     "total_agenda_items": 95,
     "total_sfr_items": 50,
     "total_attachments": 0
@@ -1040,7 +1040,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "could not reach site"
+      "status": "no recent agenda PDFs found"
     },
     {
       "county": "Dallas",
