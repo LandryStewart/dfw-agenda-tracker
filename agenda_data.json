@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-12-15T08:45:01.885890Z",
+    "last_updated": "2026-12-16T05:28:50.228513Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-16",
+    "cutoff_date": "2026-09-17",
     "total_agenda_items": 95,
-    "total_sfr_items": 50,
+    "total_sfr_items": 51,
     "total_attachments": 0
   },
   "summaries": [
@@ -926,11 +926,24 @@
       "county": "Dallas",
       "city": "Mesquite",
       "board": "City Council",
-      "meeting_date": "2026-12-03",
-      "agenda_url": "https://www.cityofmesquite.com/AgendaCenter/ViewFile/Agenda/_12032026-2326",
-      "items": [],
-      "sfr_items": [],
-      "status": "same agenda center - items shown under P&Z"
+      "meeting_date": "2026-12-21",
+      "agenda_url": "https://www.cityofmesquite.com/AgendaCenter/ViewFile/Agenda/_12212026-2334",
+      "items": [
+        {
+          "text": "LLC, for a zoning change from Planned Development - Commercial within the Town East Retail and Restaurant Area (TERRA) Overlay District to [WITHDRAWN]",
+          "attachments": []
+        }
+      ],
+      "sfr_items": [
+        {
+          "text": "LLC, for a zoning change from Planned Development - Commercial within the Town East Retail and Restaurant Area (TERRA) Overlay District to [WITHDRAWN]",
+          "attachments": [],
+          "keywords": [
+            "planned development"
+          ]
+        }
+      ],
+      "status": "success"
     },
     {
       "county": "Dallas",
@@ -2704,23 +2717,18 @@
       "county": "Wise",
       "city": "Decatur",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-12-14",
-      "agenda_url": "https://www.decaturtx.org/AgendaCenter/ViewFile/Agenda/_12142026-1613",
-      "items": [
-        {
-          "text": "Development Services Director, or their designee, determines that specific improvements are unsafe, constitute a public nuisance, contain hazardous materials requiring removal, or cannot reasonably be reused or redeveloped in a manner consistent with the City of Decatur Comprehensive Plan, applicable zoning regulations, or the character of surrounding land uses, the",
-          "attachments": []
-        }
-      ],
+      "meeting_date": "2026-12-21",
+      "agenda_url": "https://www.decaturtx.org/AgendaCenter/ViewFile/Agenda/_12212026-1615",
+      "items": [],
       "sfr_items": [],
-      "status": "success"
+      "status": "PDF parsed (330 lines) but no rezone/plat/comp plan items"
     },
     {
       "county": "Wise",
       "city": "Decatur",
       "board": "City Council",
-      "meeting_date": "2026-12-14",
-      "agenda_url": "https://www.decaturtx.org/AgendaCenter/ViewFile/Agenda/_12142026-1610",
+      "meeting_date": "2026-12-21",
+      "agenda_url": "https://www.decaturtx.org/AgendaCenter/ViewFile/Agenda/_12212026-1615",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
