@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-16T20:35:23.404592Z",
+    "last_updated": "2026-12-17T17:32:54.798821Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-17",
+    "cutoff_date": "2026-09-18",
     "total_agenda_items": 95,
     "total_sfr_items": 51,
     "total_attachments": 0
@@ -2436,35 +2436,35 @@
       "agenda_url": "https://www.roysecity.com/AgendaCenter/ViewFile/Agenda/_12082026-671",
       "items": [
         {
-          "text": "Approve a final plat for Lots 1 and 2 of the Camacho/Segura Addition, consisting of [APPROVED]",
+          "text": "Approve a final plat for Lots 1 and 2 of the Camacho/Segura Addition, consisting of",
           "attachments": []
         },
         {
-          "text": "Approve a final plat of the Erby Campbell Retail Center Lot 1R, consisting of +/- [APPROVED]",
+          "text": "Approve a final plat of the Erby Campbell Retail Center Lot 1R, consisting of +/-",
           "attachments": []
         },
         {
-          "text": "Approve a preliminary plat for The Anderson Block A, Lot 1-4, being a portion of [APPROVED]",
+          "text": "Approve a preliminary plat for The Anderson Block A, Lot 1-4, being a portion of",
           "attachments": []
         }
       ],
       "sfr_items": [
         {
-          "text": "Approve a final plat for Lots 1 and 2 of the Camacho/Segura Addition, consisting of [APPROVED]",
+          "text": "Approve a final plat for Lots 1 and 2 of the Camacho/Segura Addition, consisting of",
           "attachments": [],
           "keywords": [
             "lot"
           ]
         },
         {
-          "text": "Approve a final plat of the Erby Campbell Retail Center Lot 1R, consisting of +/- [APPROVED]",
+          "text": "Approve a final plat of the Erby Campbell Retail Center Lot 1R, consisting of +/-",
           "attachments": [],
           "keywords": [
             "lot"
           ]
         },
         {
-          "text": "Approve a preliminary plat for The Anderson Block A, Lot 1-4, being a portion of [APPROVED]",
+          "text": "Approve a preliminary plat for The Anderson Block A, Lot 1-4, being a portion of",
           "attachments": [],
           "keywords": [
             "lot"
