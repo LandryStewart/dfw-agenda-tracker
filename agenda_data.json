@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-18T17:12:41.543344Z",
+    "last_updated": "2026-12-19T16:11:50.276073Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-19",
+    "cutoff_date": "2026-09-20",
     "total_agenda_items": 95,
     "total_sfr_items": 51,
     "total_attachments": 0
@@ -1531,7 +1531,7 @@
       "city": "Princeton",
       "board": "City Council",
       "meeting_date": "2026-12-16",
-      "agenda_url": "https://www.princetontx.gov/AgendaCenter/ViewFile/Agenda/_12162026-1805",
+      "agenda_url": "https://www.princetontx.gov/AgendaCenter/ViewFile/Agenda/_12162026-1804",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
