@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-24T18:07:09.414279Z",
+    "last_updated": "2026-12-25T17:59:55.482262Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-25",
+    "cutoff_date": "2026-09-26",
     "total_agenda_items": 114,
     "total_sfr_items": 58,
     "total_attachments": 0
@@ -660,7 +660,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "no recent agenda PDFs found"
+      "status": "could not reach site"
     },
     {
       "county": "Dallas",
@@ -1073,7 +1073,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "could not reach site"
+      "status": "no recent agenda PDFs found"
     },
     {
       "county": "Dallas",
@@ -1696,7 +1696,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "no recent agenda PDFs found"
+      "status": "could not reach site"
     },
     {
       "county": "Collin",
@@ -2280,7 +2280,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "could not reach site"
+      "status": "no recent agenda PDFs found"
     },
     {
       "county": "Ellis",
