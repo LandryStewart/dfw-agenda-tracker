@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-25T17:59:55.482262Z",
+    "last_updated": "2026-12-26T17:17:52.405724Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-26",
+    "cutoff_date": "2026-09-27",
     "total_agenda_items": 114,
     "total_sfr_items": 58,
     "total_attachments": 0
@@ -2533,7 +2533,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "could not reach site"
+      "status": "no recent agenda PDFs found"
     },
     {
       "county": "Kaufman",
