@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-12-27T17:44:42.377861Z",
+    "last_updated": "2026-12-28T21:49:07.673454Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-28",
-    "total_agenda_items": 114,
-    "total_sfr_items": 58,
+    "cutoff_date": "2026-09-29",
+    "total_agenda_items": 104,
+    "total_sfr_items": 52,
     "total_attachments": 0
   },
   "summaries": [
@@ -491,7 +491,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "could not reach site"
+      "status": "no recent agenda PDFs found"
     },
     {
       "county": "Tarrant",
@@ -660,7 +660,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "no recent agenda PDFs found"
+      "status": "could not reach site"
     },
     {
       "county": "Dallas",
@@ -1696,7 +1696,7 @@
       "agenda_url": "",
       "items": [],
       "sfr_items": [],
-      "status": "no recent agenda PDFs found"
+      "status": "could not reach site"
     },
     {
       "county": "Collin",
@@ -2030,39 +2030,19 @@
       "county": "Denton",
       "city": "Cross Roads",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-12-01",
-      "agenda_url": "https://www.crossroadstx.gov/AgendaCenter/ViewFile/Agenda/_12012026-69",
+      "meeting_date": "2027-01-05",
+      "agenda_url": "https://www.crossroadstx.gov/AgendaCenter/ViewFile/Agenda/_01052027-71",
       "items": [
         {
-          "text": "Discuss and consider a recommendation to the Town Council on a final plat application for a 59.18 acre parcel located at the northwest corner of New Hope and Fishtrap Roads, Cross Roads, Denton",
+          "text": "Discuss and consider a recommendation to the Town Council on a final plat application for a 59.18 acre parcel located at the northwest corner of New Hope and Fishtrap Roads, Cross",
           "attachments": []
         },
         {
-          "text": "County, Texas. The purpose of this final plat is to add two lots to the previously approved plat for the New Hope subdivision that was approved in 2025. (Permit # 2914)",
+          "text": "Roads, Denton County, Texas. The purpose of this final plat is to add two lots to the previously approved plat for the New Hope subdivision that was approved in 2025. (Permit",
           "attachments": []
         },
         {
-          "text": "Discuss and consider a recommendation to the Town Council on a preliminary plat application for a",
-          "attachments": []
-        },
-        {
-          "text": "Denton County, Texas. The purpose of this preliminary plat is to subdivide the property for commercial development. (Permit # 2915)",
-          "attachments": []
-        },
-        {
-          "text": "Texas. The purpose of this final plat is to add a parcel to the previously approved plat for",
-          "attachments": []
-        },
-        {
-          "text": "Cross Roads, Denton County, Texas. The purpose of this final plat is to add two lots to the previously approved plat for the New Hope subdivision that was approved in 2025.",
-          "attachments": []
-        },
-        {
-          "text": "This request is to amend the final plat for the New Hope subdivision by adding two lots to the plan that was approved. The original plan showed a lot for Mustang Utility District to construct a water tank that they no longer plan to use. Also, the roadway alignment has been altered to allow for a more effective grading of the site.",
-          "attachments": []
-        },
-        {
-          "text": "Staff recommends approval of the final plat to create a 46 lot single family subdivision on the 59.48 acre parcel.",
+          "text": "Discuss and consider a recommendation to the Town Council on a preliminary plat application for a 16.78 acre parcel located at the southwest corner of US 380 and Naylor",
           "attachments": []
         },
         {
@@ -2070,28 +2050,20 @@
           "attachments": []
         },
         {
-          "text": "This request is for a preliminary plat the property along US 380 and Naylor Road for commercial lots. The property was subject to re-zoning by the Town in April of this year.",
-          "attachments": []
-        },
-        {
-          "text": "Staff recommends approval of the preliminary plat to create seven lots on the 16.78",
-          "attachments": []
-        },
-        {
-          "text": "(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)PRELIMINARY PLAT(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)(cid:172)",
+          "text": "The request would comply with the Town’s Comprehensive Plan and allow for the site to be developed for a single residential building lot. This rezoning is the first step in the development process which will include platting the site prior to any new structures being",
           "attachments": []
         }
       ],
       "sfr_items": [
         {
-          "text": "Discuss and consider a recommendation to the Town Council on a final plat application for a 59.18 acre parcel located at the northwest corner of New Hope and Fishtrap Roads, Cross Roads, Denton",
+          "text": "Discuss and consider a recommendation to the Town Council on a final plat application for a 59.18 acre parcel located at the northwest corner of New Hope and Fishtrap Roads, Cross",
           "attachments": [],
           "keywords": [
             "acre"
           ]
         },
         {
-          "text": "County, Texas. The purpose of this final plat is to add two lots to the previously approved plat for the New Hope subdivision that was approved in 2025. (Permit # 2914)",
+          "text": "Roads, Denton County, Texas. The purpose of this final plat is to add two lots to the previously approved plat for the New Hope subdivision that was approved in 2025. (Permit",
           "attachments": [],
           "keywords": [
             "subdivision",
@@ -2099,42 +2071,17 @@
           ]
         },
         {
-          "text": "Cross Roads, Denton County, Texas. The purpose of this final plat is to add two lots to the previously approved plat for the New Hope subdivision that was approved in 2025.",
+          "text": "Discuss and consider a recommendation to the Town Council on a preliminary plat application for a 16.78 acre parcel located at the southwest corner of US 380 and Naylor",
           "attachments": [],
           "keywords": [
-            "subdivision",
-            "lot"
-          ]
-        },
-        {
-          "text": "This request is to amend the final plat for the New Hope subdivision by adding two lots to the plan that was approved. The original plan showed a lot for Mustang Utility District to construct a water tank that they no longer plan to use. Also, the roadway alignment has been altered to allow for a more effective grading of the site.",
-          "attachments": [],
-          "keywords": [
-            "subdivision",
-            "lot"
-          ]
-        },
-        {
-          "text": "Staff recommends approval of the final plat to create a 46 lot single family subdivision on the 59.48 acre parcel.",
-          "attachments": [],
-          "keywords": [
-            "single family",
-            "subdivision",
-            "lot",
             "acre"
           ]
         },
         {
-          "text": "This request is for a preliminary plat the property along US 380 and Naylor Road for commercial lots. The property was subject to re-zoning by the Town in April of this year.",
+          "text": "The request would comply with the Town’s Comprehensive Plan and allow for the site to be developed for a single residential building lot. This rezoning is the first step in the development process which will include platting the site prior to any new structures being",
           "attachments": [],
           "keywords": [
-            "lot"
-          ]
-        },
-        {
-          "text": "Staff recommends approval of the preliminary plat to create seven lots on the 16.78",
-          "attachments": [],
-          "keywords": [
+            "residential",
             "lot"
           ]
         }
@@ -2416,49 +2363,11 @@
       "county": "Rockwall",
       "city": "Royse City",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-12-03",
-      "agenda_url": "https://www.roysecity.com/AgendaCenter/ViewFile/Agenda/_12032026-668",
-      "items": [
-        {
-          "text": "Consider and act on a Final Plat of the Erby Campbell Retail Center Lot 1R, consisting of +/- 15.9 acres situated in the J. Stephenson Survey, Abstract No. 188,",
-          "attachments": []
-        },
-        {
-          "text": "Consider and act on a Final Plat for Lots 1 and 2 of the Camacho/Segura Addition, consisting of +/- 4.9 acres situated in the Shelby County Survey, Abstract No. 946,",
-          "attachments": []
-        },
-        {
-          "text": "Consider and act on a Preliminary Plat for The Anderson Block A, Lot 1-4, being a portion of Block A Lot 1 of Anderson Crossing, consisting of +/- 27.2 acres situated in the John David Survey, Abstract No. 1317, Royse City, Hunt County, Texas, and any matters related thereto.",
-          "attachments": []
-        }
-      ],
-      "sfr_items": [
-        {
-          "text": "Consider and act on a Final Plat of the Erby Campbell Retail Center Lot 1R, consisting of +/- 15.9 acres situated in the J. Stephenson Survey, Abstract No. 188,",
-          "attachments": [],
-          "keywords": [
-            "lot",
-            "acre"
-          ]
-        },
-        {
-          "text": "Consider and act on a Final Plat for Lots 1 and 2 of the Camacho/Segura Addition, consisting of +/- 4.9 acres situated in the Shelby County Survey, Abstract No. 946,",
-          "attachments": [],
-          "keywords": [
-            "lot",
-            "acre"
-          ]
-        },
-        {
-          "text": "Consider and act on a Preliminary Plat for The Anderson Block A, Lot 1-4, being a portion of Block A Lot 1 of Anderson Crossing, consisting of +/- 27.2 acres situated in the John David Survey, Abstract No. 1317, Royse City, Hunt County, Texas, and any matters related thereto.",
-          "attachments": [],
-          "keywords": [
-            "lot",
-            "acre"
-          ]
-        }
-      ],
-      "status": "success"
+      "meeting_date": "2026-12-08",
+      "agenda_url": "https://www.roysecity.com/AgendaCenter/ViewFile/Agenda/_12082026-670",
+      "items": [],
+      "sfr_items": [],
+      "status": "PDF parsed (30 lines) but no rezone/plat/comp plan items"
     },
     {
       "county": "Rockwall",
