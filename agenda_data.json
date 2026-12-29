@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-12-28T21:49:07.673454Z",
+    "last_updated": "2026-12-29T18:57:22.346190Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-09-29",
-    "total_agenda_items": 104,
-    "total_sfr_items": 52,
+    "cutoff_date": "2026-09-30",
+    "total_agenda_items": 90,
+    "total_sfr_items": 45,
     "total_attachments": 0
   },
   "summaries": [
@@ -92,18 +92,31 @@
       "county": "Tarrant",
       "city": "Southlake",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-12-14",
-      "agenda_url": "https://www.cityofsouthlake.com/AgendaCenter/ViewFile/Agenda/_12142026-2379",
-      "items": [],
-      "sfr_items": [],
-      "status": "PDF parsed (17 lines) but no rezone/plat/comp plan items"
+      "meeting_date": "2027-01-07",
+      "agenda_url": "https://www.cityofsouthlake.com/AgendaCenter/ViewFile/Agenda/_01072027-2380",
+      "items": [
+        {
+          "text": "Consider: ZA26-0091, Preliminary Plat for Liberty Place, on property described as Lot 1,",
+          "attachments": []
+        }
+      ],
+      "sfr_items": [
+        {
+          "text": "Consider: ZA26-0091, Preliminary Plat for Liberty Place, on property described as Lot 1,",
+          "attachments": [],
+          "keywords": [
+            "lot"
+          ]
+        }
+      ],
+      "status": "success"
     },
     {
       "county": "Tarrant",
       "city": "Southlake",
       "board": "City Council",
       "meeting_date": "2026-12-14",
-      "agenda_url": "https://www.cityofsouthlake.com/AgendaCenter/ViewFile/Agenda/_12142026-2379",
+      "agenda_url": "https://www.cityofsouthlake.com/AgendaCenter/ViewFile/Agenda/_12142026-2378",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
@@ -780,7 +793,7 @@
           "attachments": []
         },
         {
-          "text": "Comprehensive Plan amendments may be approved by the City Council only following a [APPROVED]",
+          "text": "Comprehensive Plan amendments may be approved by the City Council only following a",
           "attachments": []
         },
         {
@@ -792,11 +805,11 @@
           "attachments": []
         },
         {
-          "text": "STAFF COMMENTS: Not applicable. The Plan anticipated the need for a market study, zoning revisit and further analysis which this Study provides. c. Events, trends, or facts after adoption of the Comprehensive Plan have changed the City Council's original findings made upon plan adoption; or [APPROVED]",
+          "text": "STAFF COMMENTS: Not applicable. The Plan anticipated the need for a market study, zoning revisit and further analysis which this Study provides. c. Events, trends, or facts after adoption of the Comprehensive Plan have changed the City Council's original findings made upon plan adoption; or",
           "attachments": []
         },
         {
-          "text": "STAFF COMMENTS: Since adoption of the Comprehensive Plan in 2019, additional information and experience have provided a clearer understanding of the corridor's redevelopment potential and the effectiveness of the existing development regulations. The Plan identified the need for additional market analysis and a review of the corridor's zoning to determine how best to encourage reinvestment. That analysis has now been completed, and [APPROVED]",
+          "text": "STAFF COMMENTS: Since adoption of the Comprehensive Plan in 2019, additional information and experience have provided a clearer understanding of the corridor's redevelopment potential and the effectiveness of the existing development regulations. The Plan identified the need for additional market analysis and a review of the corridor's zoning to determine how best to encourage reinvestment. That analysis has now been completed, and",
           "attachments": []
         },
         {
@@ -804,7 +817,7 @@
           "attachments": []
         },
         {
-          "text": "STAFF COMMENTS: Conditions along the corridor have continued to evolve since adoption of the Comprehensive Plan. Public investments, including the [APPROVED]",
+          "text": "STAFF COMMENTS: Conditions along the corridor have continued to evolve since adoption of the Comprehensive Plan. Public investments, including the",
           "attachments": []
         },
         {
@@ -816,7 +829,7 @@
           "attachments": []
         },
         {
-          "text": "Staff also finds that the approval criteria in Section 5.307.M.2.c and 2.d are met. Since adoption of the Comprehensive Plan, additional market information has become available, public improvements have been completed along portions of the corridor, and private redevelopment activity has begun. At the same time, aging commercial properties, vacant and underutilized sites, and challenges associated with the existing development regulations continue to affect reinvestment opportunities. The Study provides an updated strategy that responds to these conditions and establishes a framework for future revitalization efforts. [APPROVED]",
+          "text": "Staff also finds that the approval criteria in Section 5.307.M.2.c and 2.d are met. Since adoption of the Comprehensive Plan, additional market information has become available, public improvements have been completed along portions of the corridor, and private redevelopment activity has begun. At the same time, aging commercial properties, vacant and underutilized sites, and challenges associated with the existing development regulations continue to affect reinvestment opportunities. The Study provides an updated strategy that responds to these conditions and establishes a framework for future revitalization efforts.",
           "attachments": []
         },
         {
@@ -824,7 +837,7 @@
           "attachments": []
         },
         {
-          "text": "After the public hearing, the Planning and Zoning Commission should take action on whether to recommend amending the Mesquite Comprehensive Plan by adopting the North Gus [APPROVED]",
+          "text": "After the public hearing, the Planning and Zoning Commission should take action on whether to recommend amending the Mesquite Comprehensive Plan by adopting the North Gus",
           "attachments": []
         },
         {
@@ -897,7 +910,7 @@
           ]
         },
         {
-          "text": "Staff also finds that the approval criteria in Section 5.307.M.2.c and 2.d are met. Since adoption of the Comprehensive Plan, additional market information has become available, public improvements have been completed along portions of the corridor, and private redevelopment activity has begun. At the same time, aging commercial properties, vacant and underutilized sites, and challenges associated with the existing development regulations continue to affect reinvestment opportunities. The Study provides an updated strategy that responds to these conditions and establishes a framework for future revitalization efforts. [APPROVED]",
+          "text": "Staff also finds that the approval criteria in Section 5.307.M.2.c and 2.d are met. Since adoption of the Comprehensive Plan, additional market information has become available, public improvements have been completed along portions of the corridor, and private redevelopment activity has begun. At the same time, aging commercial properties, vacant and underutilized sites, and challenges associated with the existing development regulations continue to affect reinvestment opportunities. The Study provides an updated strategy that responds to these conditions and establishes a framework for future revitalization efforts.",
           "attachments": [],
           "keywords": [
             "unit",
@@ -926,23 +939,15 @@
       "county": "Dallas",
       "city": "Mesquite",
       "board": "City Council",
-      "meeting_date": "2026-12-21",
-      "agenda_url": "https://www.cityofmesquite.com/AgendaCenter/ViewFile/Agenda/_12212026-2334",
+      "meeting_date": "2027-01-04",
+      "agenda_url": "https://www.cityofmesquite.com/AgendaCenter/ViewFile/Agenda/_01042027-2336",
       "items": [
         {
-          "text": "LLC, for a zoning change from Planned Development - Commercial within the Town East Retail and Restaurant Area (TERRA) Overlay District to",
+          "text": "Mesquite Comprehensive Plan, adopted October 7, 2019, as amended, by adopting the North Gus Thomasson Corridor Study.",
           "attachments": []
         }
       ],
-      "sfr_items": [
-        {
-          "text": "LLC, for a zoning change from Planned Development - Commercial within the Town East Retail and Restaurant Area (TERRA) Overlay District to",
-          "attachments": [],
-          "keywords": [
-            "planned development"
-          ]
-        }
-      ],
+      "sfr_items": [],
       "status": "success"
     },
     {
@@ -1139,83 +1144,15 @@
       "county": "Dallas",
       "city": "Balch Springs",
       "board": "City Council",
-      "meeting_date": "2026-12-03",
-      "agenda_url": "https://www.cityofbalchsprings.com/AgendaCenter/ViewFile/Agenda/_12032026-1837",
+      "meeting_date": "2027-01-07",
+      "agenda_url": "https://www.cityofbalchsprings.com/AgendaCenter/ViewFile/Agenda/_01072027-1840",
       "items": [
         {
-          "text": "Conduct a briefing on Rezoning Application 006-2026 by Belmar Management LTD on subject parcel located at 3926 S Peachtree totaling (+/-) 2.0 acres from a Commercial",
-          "attachments": []
-        },
-        {
-          "text": "(C) Zone District to Single-Family (SF-6) Zone District to allow for continuation of an existing single-family home. a. Conduct a Public Hearing on the Rezoning Application 006-2026. b. Consideration and action on the Rezoning Application 006-2026.",
-          "attachments": []
-        },
-        {
-          "text": "Conduct a briefing on Rezoning Application 007-2026 by Belmar Management LTD on subject parcel located at 11413 Molly Mac totaling (+/-) 0.206 acres from a",
-          "attachments": []
-        },
-        {
-          "text": "Commercial (C) Zone District to Single-Family (SF-6) Zone District to allow for continuation of an existing single-family home. a. Conduct a Public Hearing on the Rezoning Application 007-2026. b. Consideration and action on the Rezoning Application 007-2026.",
-          "attachments": []
-        },
-        {
-          "text": "Conduct a briefing on Preliminary Plat Application 015-2026 by Adrian Solorzano to plat one lot totaling (+/-) 1.022 acres of land located at 3901 S Beltline Road to allow a retail store in a Local Retail Zone District. a. Conduct a Public Hearing on the Preliminary Plat Application 015-2026. b. Consideration and action on the Preliminary Plat Application 015-2026.",
-          "attachments": []
-        },
-        {
-          "text": "Consideration and action on Final Plat Application 006-2026 by Afify Habashy to plat subject parcel totaling (+/-) 0.96 acres located at 2401 McKenzie Road in Local Retail (LR)",
+          "text": "Consideration and action on Final Plat Application 009-2026 by Mike Bloomfield dba",
           "attachments": []
         }
       ],
-      "sfr_items": [
-        {
-          "text": "Conduct a briefing on Rezoning Application 006-2026 by Belmar Management LTD on subject parcel located at 3926 S Peachtree totaling (+/-) 2.0 acres from a Commercial",
-          "attachments": [],
-          "keywords": [
-            "acre"
-          ]
-        },
-        {
-          "text": "(C) Zone District to Single-Family (SF-6) Zone District to allow for continuation of an existing single-family home. a. Conduct a Public Hearing on the Rezoning Application 006-2026. b. Consideration and action on the Rezoning Application 006-2026.",
-          "attachments": [],
-          "keywords": [
-            "single-family",
-            "SF-",
-            "home"
-          ]
-        },
-        {
-          "text": "Conduct a briefing on Rezoning Application 007-2026 by Belmar Management LTD on subject parcel located at 11413 Molly Mac totaling (+/-) 0.206 acres from a",
-          "attachments": [],
-          "keywords": [
-            "acre"
-          ]
-        },
-        {
-          "text": "Commercial (C) Zone District to Single-Family (SF-6) Zone District to allow for continuation of an existing single-family home. a. Conduct a Public Hearing on the Rezoning Application 007-2026. b. Consideration and action on the Rezoning Application 007-2026.",
-          "attachments": [],
-          "keywords": [
-            "single-family",
-            "SF-",
-            "home"
-          ]
-        },
-        {
-          "text": "Conduct a briefing on Preliminary Plat Application 015-2026 by Adrian Solorzano to plat one lot totaling (+/-) 1.022 acres of land located at 3901 S Beltline Road to allow a retail store in a Local Retail Zone District. a. Conduct a Public Hearing on the Preliminary Plat Application 015-2026. b. Consideration and action on the Preliminary Plat Application 015-2026.",
-          "attachments": [],
-          "keywords": [
-            "lot",
-            "acre"
-          ]
-        },
-        {
-          "text": "Consideration and action on Final Plat Application 006-2026 by Afify Habashy to plat subject parcel totaling (+/-) 0.96 acres located at 2401 McKenzie Road in Local Retail (LR)",
-          "attachments": [],
-          "keywords": [
-            "acre"
-          ]
-        }
-      ],
+      "sfr_items": [],
       "status": "success"
     },
     {
@@ -2658,67 +2595,63 @@
       "county": "Wise",
       "city": "Decatur",
       "board": "Planning & Zoning",
+      "meeting_date": "2027-01-05",
+      "agenda_url": "https://www.decaturtx.org/AgendaCenter/ViewFile/Agenda/_01052027-1618",
+      "items": [
+        {
+          "text": "PP-26-0005 – Discuss and make a recommendation to the City Council regarding a Preliminary Plat application for Decatur Housing Properties Addition, Lots 1-2, Block A, City of Decatur, Wise County,",
+          "attachments": []
+        },
+        {
+          "text": "FP-26-0005 – Discuss and make a recommendation to the City Council regarding a Final Plat application for Decatur Housing Properties Addition, Lots 1-2, Block A, City of Decatur, Wise County,",
+          "attachments": []
+        },
+        {
+          "text": "PP-26-0006 – Discuss and make a recommendation to the City Council regarding a Preliminary Plat",
+          "attachments": []
+        },
+        {
+          "text": "FP-26-0006 – Discuss and make a recommendation to the City Council regarding a Final Plat application for Lot 1, Block A, Calf Ranch – James Wood Car Dealership, 15.00 acres, Hugh",
+          "attachments": []
+        }
+      ],
+      "sfr_items": [
+        {
+          "text": "PP-26-0005 – Discuss and make a recommendation to the City Council regarding a Preliminary Plat application for Decatur Housing Properties Addition, Lots 1-2, Block A, City of Decatur, Wise County,",
+          "attachments": [],
+          "keywords": [
+            "lot",
+            "housing"
+          ]
+        },
+        {
+          "text": "FP-26-0005 – Discuss and make a recommendation to the City Council regarding a Final Plat application for Decatur Housing Properties Addition, Lots 1-2, Block A, City of Decatur, Wise County,",
+          "attachments": [],
+          "keywords": [
+            "lot",
+            "housing"
+          ]
+        },
+        {
+          "text": "FP-26-0006 – Discuss and make a recommendation to the City Council regarding a Final Plat application for Lot 1, Block A, Calf Ranch – James Wood Car Dealership, 15.00 acres, Hugh",
+          "attachments": [],
+          "keywords": [
+            "lot",
+            "acre"
+          ]
+        }
+      ],
+      "status": "success"
+    },
+    {
+      "county": "Wise",
+      "city": "Decatur",
+      "board": "City Council",
       "meeting_date": "2026-12-28",
-      "agenda_url": "https://www.decaturtx.org/AgendaCenter/ViewFile/Agenda/_12282026-1617",
+      "agenda_url": "https://www.decaturtx.org/AgendaCenter/ViewFile/Agenda/_12282026-1616",
       "items": [
         {
           "text": "ZC-26-0004 – Public hearing and discussion regarding the first reading of an ordinance rezoning approximately 0.183-acre tract of land being described as Lot 5R-1, Block 37, South Decatur",
-          "attachments": []
-        },
-        {
-          "text": "RE: ZC-26-0004 – 902 S Lane St – Jiminez, Property Owner",
-          "attachments": []
-        },
-        {
-          "text": "Stephanie Jiminez, the property owner, is requesting a zoning change for the property at",
-          "attachments": []
-        },
-        {
-          "text": "Finding #1. The property is zoned Single-Family (SF-2). To develop the property as a two-family/duplex residence, rezoning is required.",
-          "attachments": []
-        },
-        {
-          "text": "Finding #4. The replat application is running concurrently with the Zoning Change",
-          "attachments": []
-        },
-        {
-          "text": "Finding #5. The request to rezone the property from SF-2 (Single-Family Residential) to",
-          "attachments": []
-        },
-        {
-          "text": "2F (Two-Family Residential) aligns with similar zoning changes that have occurred within residential neighborhoods.",
-          "attachments": []
-        },
-        {
-          "text": "Finding #6. The rezoning request is consistent with the City of Decatur’s 2050",
-          "attachments": []
-        },
-        {
-          "text": "Comprehensive Plan, specifically: i. Exploring housing options ii. Building new development as infill iii. Reduces sprawl/expansion into the unincorporated county",
-          "attachments": []
-        },
-        {
-          "text": "Conclusion #2: The rezoning request is consistent with the City of Decatur 2050 Comprehensive",
-          "attachments": []
-        },
-        {
-          "text": "Conclusion #3: The replat application is running concurrently with the Zoning Change request.",
-          "attachments": []
-        },
-        {
-          "text": "The Planning and Zoning Commission recommended approval of ZC-26-0004, 902 S Lane Street, 6-0.",
-          "attachments": []
-        },
-        {
-          "text": "PUBLICATION AND AN EFFECTIVE DATE. (ZC-26-0004)",
-          "attachments": []
-        },
-        {
-          "text": "WHEREAS, Application ZC-26-0004 has been properly made to amend Appendix B,",
-          "attachments": []
-        },
-        {
-          "text": "WHEREAS, the City Council finds that the requested zoning amendment is consistent with the Comprehensive Master Plan of the City, serves the health, safety, welfare, and aesthetic concerns of the public; is in the public interest; and that the zoning change does not unreasonably invade the rights of adjacent property owners.",
           "attachments": []
         }
       ],
@@ -2731,50 +2664,9 @@
             "acre",
             "R-1"
           ]
-        },
-        {
-          "text": "Finding #1. The property is zoned Single-Family (SF-2). To develop the property as a two-family/duplex residence, rezoning is required.",
-          "attachments": [],
-          "keywords": [
-            "single-family",
-            "SF-"
-          ]
-        },
-        {
-          "text": "Finding #5. The request to rezone the property from SF-2 (Single-Family Residential) to",
-          "attachments": [],
-          "keywords": [
-            "single-family",
-            "residential",
-            "SF-"
-          ]
-        },
-        {
-          "text": "2F (Two-Family Residential) aligns with similar zoning changes that have occurred within residential neighborhoods.",
-          "attachments": [],
-          "keywords": [
-            "residential"
-          ]
-        },
-        {
-          "text": "Comprehensive Plan, specifically: i. Exploring housing options ii. Building new development as infill iii. Reduces sprawl/expansion into the unincorporated county",
-          "attachments": [],
-          "keywords": [
-            "housing"
-          ]
         }
       ],
       "status": "success"
-    },
-    {
-      "county": "Wise",
-      "city": "Decatur",
-      "board": "City Council",
-      "meeting_date": "2026-12-28",
-      "agenda_url": "https://www.decaturtx.org/AgendaCenter/ViewFile/Agenda/_12282026-1616",
-      "items": [],
-      "sfr_items": [],
-      "status": "same agenda center - items shown under P&Z"
     },
     {
       "county": "Wise",
