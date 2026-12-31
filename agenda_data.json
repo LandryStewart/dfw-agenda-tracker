@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "last_updated": "2026-12-30T23:23:14.697845Z",
+    "last_updated": "2026-12-31T18:45:37.009740Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-10-01",
+    "cutoff_date": "2026-10-02",
     "total_agenda_items": 94,
     "total_sfr_items": 46,
     "total_attachments": 0
@@ -608,8 +608,8 @@
       "county": "Tarrant",
       "city": "Haltom City",
       "board": "City Council",
-      "meeting_date": "2026-12-15",
-      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12152026-689",
+      "meeting_date": "2026-12-21",
+      "agenda_url": "https://www.haltomcitytx.com/AgendaCenter/ViewFile/Agenda/_12212026-685",
       "items": [],
       "sfr_items": [],
       "status": "same agenda center - items shown under P&Z"
