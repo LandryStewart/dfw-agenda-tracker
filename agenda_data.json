@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "last_updated": "2026-12-31T18:45:37.009740Z",
+    "last_updated": "2027-01-01T19:07:13.526223Z",
     "cities_scanned": 98,
-    "cutoff_date": "2026-10-02",
-    "total_agenda_items": 94,
-    "total_sfr_items": 46,
+    "cutoff_date": "2026-10-03",
+    "total_agenda_items": 99,
+    "total_sfr_items": 47,
     "total_attachments": 0
   },
   "summaries": [
@@ -2325,11 +2325,40 @@
       "county": "Rockwall",
       "city": "Royse City",
       "board": "Planning & Zoning",
-      "meeting_date": "2026-12-08",
-      "agenda_url": "https://www.roysecity.com/AgendaCenter/ViewFile/Agenda/_12082026-670",
-      "items": [],
-      "sfr_items": [],
-      "status": "PDF parsed (30 lines) but no rezone/plat/comp plan items"
+      "meeting_date": "2027-01-07",
+      "agenda_url": "https://www.roysecity.com/AgendaCenter/ViewFile/Agenda/_01072027-675",
+      "items": [
+        {
+          "text": "Public hearing request to amend the City of Royse City’s Comprehensive Plan by changing the Future Land Use Plan from Rural Estates place type to Industrial place type, the subject property being a 73.2898 acre tract of land situated in the Shelby",
+          "attachments": []
+        },
+        {
+          "text": "Public hearing regarding a Zoning Change request from Agriculture District (A) to",
+          "attachments": []
+        },
+        {
+          "text": "Consider and act on an Extension Request for the Preliminary Plat of Creekside",
+          "attachments": []
+        },
+        {
+          "text": "Plan by changing the Future Land Use Plan from Rural Estates place type to",
+          "attachments": []
+        },
+        {
+          "text": "Consider and act on a Zoning Change request from Agriculture District (A) to",
+          "attachments": []
+        }
+      ],
+      "sfr_items": [
+        {
+          "text": "Public hearing request to amend the City of Royse City’s Comprehensive Plan by changing the Future Land Use Plan from Rural Estates place type to Industrial place type, the subject property being a 73.2898 acre tract of land situated in the Shelby",
+          "attachments": [],
+          "keywords": [
+            "acre"
+          ]
+        }
+      ],
+      "status": "success"
     },
     {
       "county": "Rockwall",
